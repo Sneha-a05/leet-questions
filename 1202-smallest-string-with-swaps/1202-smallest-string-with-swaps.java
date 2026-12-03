@@ -1,60 +1,67 @@
 class Solution {
-    int n;
-    String s;
-    List<Character> alpha;
-    List<Integer> ind;
-
-    public void bfs(int src, boolean[] vis, List<Integer>[] adjList) {
-        alpha = new ArrayList<>();
-        ind = new ArrayList<>();
-        Queue<Integer> q = new LinkedList<>();
-        q.offer(src);
-        vis[src] = true;
-
-        while (!q.isEmpty()) {
-            int node = q.poll();
-            ind.add(node);
-            alpha.add(s.charAt(node));
-            for (int neigh : adjList[node]) {
-                if (!vis[neigh]) {
-                    q.offer(neigh);
-                    vis[neigh] = true;
-                }
-            }
+    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
+        int n = s.length();
+        DSU dsu = new DSU(n);
+        for(List<Integer> pair : pairs){
+            dsu.union(pair.get(0), pair.get(1));
         }
+        int[] root = IntStream.range(0,n).map(dsu::find).toArray();
+        StringBuilder[] letters = new StringBuilder[n];
+        for(int i=0; i<n; i++){
+            if(letters[root[i]] == null){
+                letters[root[i]] = new StringBuilder();
+            }
+            letters[root[i]].append(s.charAt(i));
+        }
+        for(StringBuilder chars : letters){
+            if(chars == null){
+                continue;
+            }
+            char[] sorted = chars.toString().toCharArray();
+            Arrays.sort(sorted);
+            chars.setLength(0);
+            chars.append(sorted).reverse();
+        }
+        StringBuilder result = new StringBuilder(n);
+        for(int r : root){
+            StringBuilder chars = letters[r];
+            result.append(chars.charAt(chars.length()-1));
+            chars.setLength(chars.length()-1);
+        }
+        return result.toString();
+    }
+}
+
+class DSU {
+
+    private final int[] parent, rank;
+
+    DSU (int n){
+        parent = IntStream.range(0,n).toArray();
+        rank = new int[n];
     }
 
-    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
-        this.n = s.length();
-        this.s = s;
-        List<Integer>[] adjList = new ArrayList[n];
-        for (int i = 0; i < n; i++) {
-            adjList[i] = new ArrayList<>();
+    int find(int x){
+        while(parent[x] != x){
+            x = parent[x] = parent[parent[x]];
         }
-        for (int i = 0; i < pairs.size(); i++) {
-            int u = pairs.get(i).get(0);
-            int v = pairs.get(i).get(1);
+        return x;
+    }
 
-            adjList[u].add(v);
-            adjList[v].add(u);
+    void union(int x, int y) {
+        x = find(x);
+        y = find(y);
+        if(x == y){
+            return;
         }
-
-        boolean[] vis = new boolean[n];
-
-        char[] ans = new char[n];
-
-        for (int i = 0; i < n; i++) {
-            if (!vis[i]) {
-                bfs(i, vis, adjList);
-                Collections.sort(alpha);
-                Collections.sort(ind);
-
-                for (int j = 0; j < ind.size(); j++) {
-                    ans[ind.get(j)] = alpha.get(j);
-                }
-            }
+        if(rank[x] < rank[y]){
+            int tmp = x;
+            x = y;
+            y = tmp;
         }
-
-        return new String(ans);
+        parent[y] = x;
+        if(rank[x] == rank[y]){
+            rank[x]++;
+        }
     }
 }
