@@ -375,6 +375,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sneha-a05/leet-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Sneha-a05/leet-questions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sneha-a05/leet-questions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Sneha-a05/leet-questions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Sneha-a05/leet-questions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Sneha-a05/leet-questions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Sneha-a05/leet-questions/tree/master/1140-stone-game-ii) |
@@ -422,6 +423,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/Sneha-a05/leet-questions/tree/master/0029-divide-two-integers) |
 | [0090-subsets-ii](https://github.com/Sneha-a05/leet-questions/tree/master/0090-subsets-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Sneha-a05/leet-questions/tree/master/0672-bulb-switcher-ii) |
 | [0980-unique-paths-iii](https://github.com/Sneha-a05/leet-questions/tree/master/0980-unique-paths-iii) |
 | [1386-cinema-seat-allocation](https://github.com/Sneha-a05/leet-questions/tree/master/1386-cinema-seat-allocation) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Sneha-a05/leet-questions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
@@ -604,6 +606,7 @@
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Sneha-a05/leet-questions/tree/master/0099-recover-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Sneha-a05/leet-questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0672-bulb-switcher-ii](https://github.com/Sneha-a05/leet-questions/tree/master/0672-bulb-switcher-ii) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/Sneha-a05/leet-questions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Sneha-a05/leet-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sneha-a05/leet-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -624,6 +627,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Sneha-a05/leet-questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0301-remove-invalid-parentheses](https://github.com/Sneha-a05/leet-questions/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Sneha-a05/leet-questions/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/Sneha-a05/leet-questions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Sneha-a05/leet-questions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sneha-a05/leet-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sneha-a05/leet-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
